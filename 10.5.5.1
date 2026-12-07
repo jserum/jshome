@@ -5980,16 +5980,14 @@ config system automation-stitch
     next
 end
 config system federated-upgrade
-    set status failed
+    set status initialized
     set source auto-firmware-upgrade
-    set failure-reason download-failed
-    set failure-device "FGT60FTK20008931"
-    set upgrade-id 10
+    set upgrade-id 11
     config node-list
         edit "FGT60FTK20008931"
             set timing immediate
-            set maximum-minutes 81
-            set setup-time 07:38 2026/12/05 UTC
+            set maximum-minutes 120
+            set setup-time 06:59 2026/12/10 UTC
             set upgrade-path 7-2-14
         next
     end
@@ -7122,92 +7120,92 @@ config vpn certificate ca
 end
 config vpn certificate local
     edit "Fortinet_CA_SSL"
-        set password ENC oL3/rlcOIFg7x+c9d7lItSMNDNqe8XeD9IuM5R+99PQL4cJgt6K8xPw6p0lLbfUe303B8zeAnw1y6NbH6EUdqC2JDtzRaR/FL0HIYMkelZixGVOsWAWBxsvd48uB4fAcADMrVv6T+3H1C2GJT73+HP+fOIzSW8nNwXVZqtn81Gb9r/EqwXqHCHuZajJoi3MOoKkOSg==
+        set password ENC YRZtYE0jtIqJmUdwT3H5OdO7OhL7yIrcJ6kHWaAm8yNaW3d4t5LkuDC3jF8QWjbLGxqhfcuh1ye0+O6bppgoXu7tfC4D7leLLpQCjiyNWMNAcSnXBLxC8g0tSkrDt0/xzFX7a4WlPGgtrErt60rzbFcoDEiL54HfIdlUOewU0qJ6fZgM/pOrJrLoaTiKigrlKx75eA==
         set comments "This is the default CA certificate the SSL Inspection will use when generating new server certificates."
         set range global
         set source factory
     next
     edit "Fortinet_CA_Untrusted"
-        set password ENC zMCdcl0lcCo8U3c3msrAkItpQcj0j+kSIhrXHMyP6XcrQxT5gR2ttLSJcTKvxh5NhocrJuRbmF4ipjfK9/db8lXLZuIAs65OHGRCgZPXqMQJmtoLpYfckoK+RccP21Lq5u7y11bUy30VR3WuVkFFzktQEqM8YCBv3mob35gwglg5vMTQin2LUpxAyHvJIACrIDtc6w==
+        set password ENC Nrk8kJ/VbPOCy39dYB++h67rTPm45h8TeiOD052SBvImgJvIRnj7AesJPmL4WFzmHBZrSXYuv1wmZiGgNrWD62Tb0qM2birxYRcqSDFXLazqF4DS5JfIxdsq012osgWfp8dKhGgoE34/wVHd8dT0gCH73cAQJsXmFnreFTA/v25pCi4ps5wXD1aGQz2cVACfe51DcQ==
         set comments "This is the default CA certificate the SSL Inspection will use when generating new server certificates."
         set range global
         set source factory
     next
     edit "Fortinet_SSL"
-        set password ENC FrB7Qlpw24cWWT6zuU1+6assKa1IxlgIGSZfT3bhDDjb+uksQUJij7TnCFuPmWOLEBQjy/cyGrTXkmWBBkt0ujcxupj3iWem0DVnlGl8kYtO8ixCk7xlLbLP4fd/dQsrehfyWJ4uREJG0/co/3lCbEJZZ7jcjtx7sne4fvWqf+hSqlwjqT7Iu5QGUT91J6l3i5g+sA==
+        set password ENC 1s5QuLd8FaUgvn5ytPBRaGLorZQ5XTO9rB9DiI3K7kXgaGWzrZRkD9NypbYA+7AlISmXJxx5jqOwIYx7Fme0bmz53YANj/gAomzQ8/PqJsAkdhI+2daQalrXQ/2SqH/6ewwg/xiL693UGIhbXiu14n2WCb+RXrB1F4AELjzTdTrwyZDs6OBC41+t89Xbcj9Z/hcDBQ==
         set comments "This certificate is embedded in the hardware at the factory and is unique to this unit. "
         set range global
         set source factory
     next
     edit "Fortinet_GUI_Server"
-        set password ENC 4YgFmoxbMywyuNjTSRZIzhfTRgZir9Q4sk0iW+uxh8H768kkw27h9PDVghih/unZvq1F/aTY/X2MHG1a1YgrCBq9Ubu4tRzwMQuejexyCTIEWXSvgR79S6RlwoftlzVyXJs6YWpZXHn6PGITB4LMq/d/IEiUGzP8OycoxN/yXrInQ7ZnmDdHjipQ/gzjOgt7uRhyPg==
+        set password ENC 0Z/auCdQ+BMJfnONTXLtKZoS9V22bzI/ZB+kz29+199qkzl7lgumX7ZyNNRickIN5lzqzdJ+AcXCg+6c54C+c4yQ4KXIsnD7GvVlZHMkxUcfq73A/IjfUidrWw7vqb/fr/WOc1tFn74hfEE8Xy1dbnRyTWxSgVD5wSCNG0pHvh45K4kuDyABVIFx+Jmo6Q6XcwlWgg==
         set comments "This is the default CA certificate the SSL Inspection will use when generating new server certificates."
         set range global
         set source factory
     next
     edit "Fortinet_SSL_RSA1024"
-        set password ENC eWtiCk8aVKfRhcjg5siL0Kxy8F1UeTG0G2jg+fPb5NWLc1QjvWofzY9OISS1x3WW5h1PhawNzZWHtU31DwwSMbW5X/W8+r3EngBe6hrShwRh/KrZn0Z+iTJhIm6awfh18yxjnX3awkV9GeMqgLFedZluh7x4we346C4XozaeV/DG/VUsuV8pZnMEOZqPbQk7KtmT6g==
+        set password ENC 4rheHhzasgw+BA1vRotoUE0LGadP19/Svq2RPJ4jKnOHH7po/Qag9aJXpSzIx1jC4kFAor6sZWD2fRqGB7isa7EE0et/Db80ezjf5t2wIm/nIT5BctC4pscTdZgwVmEKe9jgW68XC/so+92ipFKWwxITnXTjgyNH1SNDkDaJdeQQz73nBw6UVq3aozEK9l29B2v3Nw==
         set comments "This certificate is embedded in the hardware at the factory and is unique to this unit. "
         set range global
         set source factory
     next
     edit "Fortinet_SSL_RSA2048"
-        set password ENC JikbPMSZez45/UpzM5gNtnjsWskgld2BfJ0rMUqM8mW+O2RWy4omm4eZKRUT5WuWih68aMWBN4CJghV2sXzTsIHzlSjlKfQ5OR4dCMCXorubCfT91t27aq/m7Tq2k70Nf9p4SG4Go6d2J3jCFdNSufdN+/hnZW1WAJzM75QTc915QckKFncwt8LYadYOSRLoIVSTag==
+        set password ENC gH/CAw6DUlsmVlad8OmV+2z55zkD2SQXEhkc61E9HTIwFd9f4JVH+pYpDOuP7PNla/juesWLxz23K03x4nkcpTErxmrq5VG770RBCuX8U2BMuFo+JJO7bcJUWMmjKstWxkuOm6MnmykvXp6cYkAmBnYWdhyYkUY3Rm693h+QcypN0fuwyupzz71au0pc+/WaqFDsPA==
         set comments "This certificate is embedded in the hardware at the factory and is unique to this unit. "
         set range global
         set source factory
     next
     edit "Fortinet_SSL_RSA4096"
-        set password ENC iFwCbqHN1iurz3tW3SA+GB6+KlQ+dQdRm3CsuqnKHlpGLXZUj3EOcXDX+5ydPQUWN7MUFpcDya8EwhifbRa2Ou38rT8BsAIadbQhW2Mv3xAFXHMetYYzDQzzOJ5f4Wpmd3lG5Siu5gofM1zw7kDha45/TDTWrjz6OTWQryy5QrBUUqpKKxJttPTTXlLAVZW3FZCW7A==
+        set password ENC GwGOkKh1i+aYePMpw9HTgb/Ex7w+81b0tlC36+pIebuYfVkyw5T+IYnAE/NNVPHCcoGNr/a6/H8YXAfZHAmYsWMl+FfUjZvpHT1UJwE6pY0LKR3M0pnaM0fbgWQLWcQ6/+E7eCUMo/CVXzcikmpdNeSzhtB8bCtTcnZSPVwRwVn/qiKIP/W352m255/LcsRHY9BESw==
         set comments "This certificate is embedded in the hardware at the factory and is unique to this unit. "
         set range global
         set source factory
     next
     edit "Fortinet_SSL_DSA1024"
-        set password ENC 64W5oT1JrQRs8bBm6EpqfjnGPGbiskafkOOYgP9jFIj3ipmE6oj56Zd0Keb3UyEnlLaLKiLe+tJ6CBiFHgDR4jSbwUhPm4N8p1wzyrfkIhncykhzDKOzp0LfB2AMizMoRyfWAGpRyRSph4ojOlrCte/qg/L6FZUSjzsSMF9qWT0yd2YFrN1AD+vxBEUOPw0cYrxp6A==
+        set password ENC F+mmCab/V9CmgTOzkyB2PdUl9kR7axV/ad11dCGY07eWTdHPArggJThZ0bBO6S4SwEJvf8MzizjrFVGiesBoww+c14JiUifLmMgSwxoAg4jdAry4lELAqpKoRmuQGq94Sk5MBtEjwRSVI4LTWhzjDpiXfowEN9R7CEwWQjUGOPmPZAA25eIgmcjmeYbGWsHn6aXjjA==
         set comments "This certificate is embedded in the hardware at the factory and is unique to this unit. "
         set range global
         set source factory
     next
     edit "Fortinet_SSL_DSA2048"
-        set password ENC O4RS3x/TiOx3dopVkuzfdZLpqQ1MjAyiYvEjgV0zzQasWECrQlzfY7UvIBba26V3iXUQiRSc7oGkMSVnDmLTf+3Ea0+0jc6UBmxJUWtUSy38OFo5/mr0WuwGc6151uGJ2CKZLF++H1+uW5JLrp+oW8hOX2UKvHdk054pEMlWNaWs4rAn8CANpc223wve9Eg/aYIm+Q==
+        set password ENC 7pywOki60a3DG/CHbXPRDGqYCTVw5sIvXc5X91GvLvjZfaXQwBWBBHTsvWqkRgA/rVdZwhL1nXE6yfDtfrKV5rjNr/HICBth40CjT6QXsRCNo4jsLTGqCG3lKHvHASjqeaBweN7BWg1lghAp/iY/Ky16Uf+bv1NwRg8G9GxiV6GhdgZik7oG4OBxj4S98molEceWzQ==
         set comments "This certificate is embedded in the hardware at the factory and is unique to this unit. "
         set range global
         set source factory
     next
     edit "Fortinet_SSL_ECDSA256"
-        set password ENC eSPxMTF39EIH3a5A6piW7lXN3gfmq2J4dFYQDdd7Djj+eFxZcgs5v7s2svSHLVp9GESSY4yvPGLmVjL0nkhZUrrxF9ssdrivbtv4GOCDLgVrNWfbAjwaMt++8YyZbzHHqwKKbOhRPHN74OVOmoTu8r9GVA+nr3bjTC8VofSsIf3AxV0GB7OvckkFiQ/Vaxh6UQ3Xlg==
+        set password ENC Y0WOBq5AyX7TQOnty86WQx36Z0ZjWLiQWySKunn2XXkaS3Dr0gZuv9EBVEtcbUxkt43hETHzCnlfw2XbMnfK1o2kBLAiVV4rOrLZZHnjXgCxfMI8CiI2O2G6bOoxpmkotuoN5Sf+fSmcK0mkYY7TVe42pku6e+cP6sozPtt/s0oDdiNhIKmGWlDFLk2icmn3rJ25Ig==
         set comments "This certificate is embedded in the hardware at the factory and is unique to this unit. "
         set range global
         set source factory
     next
     edit "Fortinet_SSL_ECDSA384"
-        set password ENC 4JM8DAiOve66MeXNkLc1nzypQIBOAAbvi17GswoSXUEdM8lv2FdEi2RmvnssfoBnyN9kKnWEoJv76RMT/D8cKdtFCtTVKExv8vY1qd/BCk3Lo100VIIuxdlE4Ed7L8DZy1yN4F8gI8H1OZFhmI9y/LRcXHDEt/O0u33h2E1MryHogvESYhWbFk5kNpVjdibCc9YdPQ==
+        set password ENC iR1dUunW8sdh26Lsl0dQ2vSSuyyPYaholiAutv0yXjJflBSd9G4edA4axCxAexNlS4vghHJxF/rvBJuiufhzlpxiwBG7pVzyvNVN3C2X9mnE8CEzmCT2hboGTe1Lx8Gw/yr2gbAhejZxrLKnnSS6scpNSHMzLtfFOOCBb16VOlfQFHjo/OGbs90TQZHv8dUD8N460w==
         set comments "This certificate is embedded in the hardware at the factory and is unique to this unit. "
         set range global
         set source factory
     next
     edit "Fortinet_SSL_ECDSA521"
-        set password ENC 4DkzaNUVLotvNyq3ReVmE1P+L6LZHxyCE6eJn5cCS7TQ439epAyYmpzX1I8IgrRiSu/pBa4nXPcfZt0bmck6QLkOCodnN3nw4xxBUEdcHJfu9xf1cXjC0kMWZCSmehjgZiPRrSpUSzojr7jFoA9JV/kEPUy8cekzhj5lCMq6Kni1x5qJmAoKto7sDnMgLog4g+ePpA==
+        set password ENC FpvwQi41oEg/hkFaUEPUsO6SGNY7U5ZiK4GSJuW7HW9ya5r8lC1RGMvAGF6Z5LwwttAESwp4bglkeKMun6tn/qyQE4x1t/HnTuqVHyXjgOPJjlL7I7YXDyZFqrb0A2Oyqv3pAJ2mDHiedan7otbLHsmDENXSJcdGNQUvJa3q/dzCOMaBxFDM7hWwTJfRl55aEqpjdA==
         set comments "This certificate is embedded in the hardware at the factory and is unique to this unit. "
         set range global
         set source factory
     next
     edit "Fortinet_SSL_ED25519"
-        set password ENC IclDsh53RzonHqZPGirg4te8u/WwzSb8GGVNAKsNqeXlWRKfaB9esa28rY3D1m/4h3zlgww4p+j2lmqHCzhKu1xJuFZhVNp6mxJyELjfgYJjGSiWUe+pDwe9xIq+cvP+TuuTXv8ahgTfs29b9pwaJqzTIGwL+IFZ7pOVwxZULZ3CjPrn6WiuBlIeBpCXbvujYnEhTw==
+        set password ENC Ov3gHLtcOiDUNsJNuAqT/5+5CYV1SUXEwrDHe8Yt8vFcKEeBS0ZkytXA0aCCLo0JZrxakc30S9/MNeeu5/Goy1QTGqXNll5HCFc1XqWLxDzJm91R1dltVAqD0KHJc1eP9/afgtYfX7sYLFLEdKu9aUdFoIfrYWdizfi/Fb5chPshHNNu4I39XxWUsnwT/CkGOyXa3g==
         set comments "This certificate is embedded in the hardware at the factory and is unique to this unit. "
         set range global
         set source factory
     next
     edit "Fortinet_SSL_ED448"
-        set password ENC PfqRx0hYvUcWA+xxfR6Iv+VRT75suAj+9dDfcE4k8f6DSoIx/flmXGSp0A4lZ3nJ7Xn5oLEJ3LfQ9+bnL8ZlwlkM54AJorhCv4z5fVmAw0/gR5XxUT3craOJuaAKo9iAKP4PVp9YtvLWboEa8eR3Ddfi+KSAMUKvf0uPYcbBK0gPpdk/Xhpyvjjl46b3VugE58b5EQ==
+        set password ENC SdWe6u5a7uJ3suK83mv+6P6zRUnQCwxeFbJ/OwZU8F2LL7MItWG2arEjtl4V22mB9CgAlhug31YNMwHKWYDwt40xoFAnfXgE+7rxpNoKUJ1nLkRKKufq+JTcawmtx2gfITDKfVXc4rrfbjqbyaTUBVtLzfpyq1o4H/Dph432WD2+WHL220Sv7E8Yb31VGZ696z43HQ==
         set comments "This certificate is embedded in the hardware at the factory and is unique to this unit. "
         set range global
         set source factory
     next
     edit "Backup SSL VPN"
-        set password ENC 5sy1lZO8XVnudskPo0/BoKT7kt98cU8c2jJbHxBXEpBL/6fL3bdsN3fT3UzgfEywTV1m+kMY4fuK2YvkTdR+Yk3DLi5p7p7AWSlu3Ri8kL10dzjhhk5XVz1liGperSZZzg2fd6Rp49/Iod0fFgm/ufuMktpE9Vyt1pBn9eCRVuFjXxpgXPtYUup9vxUE6SCkWfuhAA==
-        set comments "Error (Your account is temporarily prevented from requesting certificates for jserum.duckdns.org and possibly others. Please visit: https://portal.letsencrypt.org/sfe/v1/unpause?jwt=eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJTRkUgVW5wYXVzZSIsImV4cCI6MTc5NzgzMzIxMiwi on Mon Dec  7 06:06:52 2026 (UTC)"
+        set password ENC 8+WWYx3mglVxG39f/WW/igOvW7kDqTqxzC3I9nQw/VnJ1gNy0iNhHwg3TVksp+SiSb1xAhAbHpdkmsZXPj3lA8Tj/BSROh2pJ9q7trHuIu2+9Nmksd7ay31/ueodzyQhv61s5zJ1ZF3iJnuj2VPYsvadqy9ueslgh6/+t2dZ2lwgGK3+P7Deh5C8rxORktxYxq2Dbg==
+        set comments "Error (Your account is temporarily prevented from requesting certificates for jserum.duckdns.org and possibly others. Please visit: https://portal.letsencrypt.org/sfe/v1/unpause?jwt=eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJTRkUgVW5wYXVzZSIsImV4cCI6MTc5Nzg1NjEyMSwi on Mon Dec  7 12:28:41 2026 (UTC)"
         set range global
         set enroll-protocol acme2
         set acme-domain "jserum.duckdns.org"
